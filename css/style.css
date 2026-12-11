@@ -1,0 +1,477 @@
+
+ a{
+    display: inline-block;
+    text-decoration: none !important;
+  }
+  :root{
+    --bgcolor:#F8F9FA;   
+    --yellcolor:#f77f0f;    
+    --blue:/*#50bfc0*/ #1cb7b9;
+    --ash:#353535;
+  }
+  /*////////////TOP////////////////////*/
+  .topbar{
+    background: #000;
+    font-family: "Roboto", serif;
+  }
+  .logo{
+    width:200px;
+  }
+  .mail{
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+  }
+  .mail i{
+    color:var(--blue);
+    font-size: 30px;
+  }
+  .mail label{
+    display:block;
+    font-weight: bold;
+  }
+  .item{
+    margin-left: 20px;
+    color:#fff;
+  }
+  .call{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin-top: 15px;
+  }
+  .call i{
+    color:var(--blue);
+    font-size: 30px;
+  }
+  .call label{
+    display:block;
+    font-weight: bold;
+  }
+  /*/////////navbar/////////////*/
+  .mynav li a{
+    font-family: "Roboto", serif;
+    text-transform: uppercase;
+  }
+  .mynav li{
+    margin-right: 50px;
+  }
+  .mynav li a:hover{
+    background: var(--blue);
+  }
+  .dropdown-menu li{
+    margin-right: 0 !important;
+  }
+  .dropdown:hover>.dropdown-menu {
+    display: block;
+  }
+  
+  .dropdown>.dropdown-toggle:active {
+    /*Without this, clicking will make it sticky*/
+      pointer-events: none;
+      background: var(--blue);
+  }
+ 
+  /*//////////////////export////////////////////////*/
+  .expo{
+    width:100%;
+  }
+  .expoimg{
+    width:100%;
+  }
+  .line{
+    background: var(--blue);
+    width:200px;
+    height:60px;
+    box-shadow: 0 0 20px -7px #ddd;
+    padding: 10px;
+    max-width: 95%;
+    margin: auto;    
+    z-index: 9;
+    position: relative;
+    top:-30px;
+    text-align: center;
+  }
+  .head{
+    font-family: "Roboto", serif;
+    text-transform: uppercase;
+    text-align: center;
+    position: relative;
+  }
+  .head::after{
+    content:'';
+    position: absolute;
+    top:43%;
+    right:18%;
+    background: var(--blue);
+    width:100px;
+    height:4px;
+
+  }
+  .head1{
+    font-family: "Roboto", serif;
+    text-transform: uppercase;
+    text-align: center;
+  }
+
+  .line p{
+    font-family: "Roboto", serif;
+    text-transform: capitalize;
+    color: #fff;
+  }
+  .abtsectn{
+    background: #ddd;
+    padding: 30px 0;
+  }
+
+  #more 
+  {display: none;}
+
+  .abtbtn{
+    background: var(--blue);
+    font-weight: 600;
+    font-family: "Roboto", serif;
+    border: none;
+    padding: 10px;
+    
+  }
+  .abtbtn:hover{
+    box-shadow: rgba(0, 0, 0, 0.09) 0px 3px 12px;
+  }
+  .para{
+    text-align: justify;
+    font-family: "Roboto", serif;
+  }
+  /*///////////////why-choose//////////////////////////*/
+  .choose{
+    text-align: center;
+    padding: 10px;
+  }
+  .choose:hover{
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  }
+  .choose h3{
+    font-family: "Roboto", serif;
+    font-size: 20px;
+    text-transform: capitalize;
+    color: #000;
+    margin: 20px 0;
+  }
+  .choose p{
+    font-family: "Roboto", serif;
+    font-size: 16px;
+    text-align:center;
+    color: #888;
+  }
+  /*//////////////-manufacturer-//////////////////////*/
+  .name{
+    font-family: "Roboto", serif;
+    text-transform: uppercase;
+    color: #fff;
+    font-size: 16px;
+  }
+  #owl1 .item{
+    background: var(--blue);
+  }
+  .active{
+    background: var(--blue);
+  }
+  /*/////////////solutnbox////////////////*/
+  .solutnbox{
+    background: var(--blue);
+    padding: 30px 0;
+  }
+  .hed{
+    float:left;
+    font-family: "Roboto", serif;
+    font-size: 16px;
+    text-transform: capitalize;
+    color: #fff;
+  }
+  .contbtn{
+    float:right;
+    background: #fff;
+    padding: 10px 12px;
+    font-family: "Roboto", serif;
+    font-size: 16px;
+    text-transform: capitalize;
+    
+  }
+  .contbtn a{
+    color: var(--blue) !important;
+  }
+/*--------------footer---------------------*/
+.footer{  
+  background: #000;
+  padding: 10px 0;
+}
+
+.foot-items{
+  margin:0;
+  padding:0;
+  list-style: none;
+}
+.foot-items li a{
+  text-decoration: none !important;
+  color: #fff !important;    
+  font-size: 14px;
+  font-weight: 400;
+  margin: 5px 0;    
+  display: flex;
+} 
+.foot-items li a i{
+  margin-right: 10px;
+  margin-top: 8px;
+} 
+.foot-para{
+ color: #fff !important;    
+  font-size: 14px;
+  font-weight: 400;     
+} 
+
+.foot-small{
+  color:var(--blue) !important;    
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 2;
+  font-style: italic;   
+  text-transform: capitalize;
+  position: relative; 
+} 
+/*.foot-small::after{
+ content: '';
+ position: absolute;
+ bottom:0;
+ left:0;
+ background: var(--blue);
+ width: 40px;
+ height: 4px;
+ border-radius: 5px;
+}*/
+.foot-logo img{
+  width:300px;  
+}
+
+/*------------------last-line---------------*/
+.rights{   
+ padding: 8px 0;
+ border-top: 1px solid #fff;  
+  margin-bottom: 0;
+  color: #fff;
+  font-size: 12px;
+  text-align: center;
+}
+
+.righta span a{
+  display: inline-block;
+  color:#aaa9a2 !important;     
+  font-size: 14px;
+}
+/*///////////////////////////////////////////////////////////////////*/
+/*/////////////////////////leather/////////////////////////////////////////*/
+.glove_titl {
+	font-family: "Roboto", serif;
+	font-size: 24px;
+  font-weight: bold;
+	text-transform: capitalize;
+	color: var(--blue);
+	margin: 20px 0;
+}
+.glove_no{
+  font-family: "Roboto", serif;
+	font-size: 18px;
+  font-weight: bold;
+	text-transform: capitalize;
+	color: var(--ash);
+	margin: 20px 0;
+}
+.glovesimg{
+  margin-bottom: 30px;
+}
+
+#glove_owl1 .active, #glove_owl2 .active, #glove_owl4 .active, #glove_owl5 .active, #glove_owl3 .active{
+  background: transparent !important;
+}
+/*/////////////////////////////////////////////////////////*/
+/*////////////////////////plastics/////////////////////////////////*/
+.column{
+  flex: 0 0 20%;
+  max-width: 20%;
+}
+.pro-image{
+  width:100%;
+  overflow: hidden;   
+}
+.pro-image img{
+  width: 100%;   
+}
+.product-items:hover .pro-image img{
+  animation:zoom-in-out 2s ease-out;
+}
+@keyframes zoom-in-out{
+  0%{
+      transform: scale(1,1);        
+  }
+  50%{
+      transform: scale(1.2,1.2);
+  }
+  100%{
+      transform: scale(1,1);       
+  }
+}
+
+.hd{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+  color:#fff;
+  text-transform: capitalize;
+  border-radius: 10px;
+  text-align: center;
+  padding: 10px 0;
+}
+.product-items{
+  background: #fff;
+  padding: 15px;    
+}
+.product-items h4{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight:bold;
+  text-transform: capitalize;    
+  text-align: center;
+  margin-top: 20px;
+}
+/*---------------------------video------------------------*/
+#vid{
+  object-fit: initial;  
+  width:100%;
+}
+/*////////////contact//////////////////////*/
+.contact_form{
+  background: var(--blue);
+  padding: 30px;
+}
+#contactForm .form-group  {
+  margin: 30px 0;
+}
+.info_item h6{
+  font-family:  "Roboto", sans-serif;
+  color:black; 
+  font-size: 18px; 
+  font-weight: 600;
+}
+.info_item h6 a{
+  font-family:  "Roboto", sans-serif;
+  color:black; 
+  font-size: 18px; 
+  font-weight: 600;
+}
+.info_item p {
+  font-size: 16px;
+  font-weight: 600;
+  color: #666;
+  line-height: 24px;
+  
+}
+.green-btn{
+  color: #fff;
+  background: var(--yellcolor);
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+}
+/*///////////////////////////////////////*/
+ /*------------lightbox----------------*/
+   /* The Modal (background) */
+   .modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    padding-top: 100px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: black;
+  }
+  
+  /* Modal Content */
+  .modal-content {
+    position: relative;
+    background-color: #fefefe;
+    margin: auto;
+    padding: 0;
+    width: 90%;
+    max-width: 1200px;
+  }
+  
+  /* The Close Button */
+  .close {
+    color: white;
+    position: absolute;
+    top: 10px;
+    right: 25px;
+    font-size: 35px;
+    font-weight: bold;
+  }
+  
+  .close:hover,
+  .close:focus {
+    color: #999;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  /* Hide the slides by default */
+  .mySlides {
+    display: none;
+  }
+  
+  /* Next & previous buttons */
+  .prev,
+  .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -50px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  
+  /* Position the "next button" to the right */
+  .next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+  }
+  
+  /* On hover, add a black background color with a little bit see-through */
+  .prev:hover,
+  .next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+  
+  /* Number text (1/3 etc) */
+  .numbertext {
+    color: #f2f2f2;
+    font-size: 12px;
+    padding: 8px 12px;
+    position: absolute;
+    top: 0;
+  }
+  
+  /* Caption text */
+  .caption-container {
+    text-align: center;
+    background-color: black;
+    padding: 2px 16px;
+    color: white;
+  }
